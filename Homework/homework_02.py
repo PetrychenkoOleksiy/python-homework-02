@@ -17,14 +17,14 @@ print (a // 60, "години", a % 60, "хвилин")
 
 # 3. Перетворення хвилин у години
 
-a = int(input('Введіть кількість хвилин :'))
+a = int(input("Введіть кількість хвилин :"))
 hours, minutes = divmod( a , 60)
 print ("годин = ", hours)
 print ("хвилин = ", minutes)
 
 # 3. Перетворення секунд у години, хвилини, секунди
 
-qnt = int(input('Введіть кількість секунд :'))
+qnt = int(input("Введіть кількість секунд :"))
 a, remainder = divmod( qnt , 3600)
 b,c = divmod (remainder, 60)
 
@@ -34,8 +34,8 @@ print (c)
 
 # 4. Розрахунок знижки
 
-price = float(input("Введіть ціну товару :"))
-discount = float(input("Введіть знижку (%) :"))/ 100
+price = float(input("Введіть ціну товару :  "))
+discount = float(input("Введіть знижку (%) :    "))/ 100
 discounted_price = price - (price *  discount)
 print("Ціна за знижкою :", discounted_price)
 
@@ -47,14 +47,14 @@ print('Остання цифра числа = ',(num %10))
 
 # 6. Периметр прямокутника
 
-length = float(input("Введіть довжину :"))
-width = float(input("Введіть ширину :"))
+length = float(input("Введіть довжину : "))
+width = float(input("Введіть ширину :   "))
 perimeter = 2 * (length + width)
 print("Периметр прямокутника =", perimeter)
 
 # 7. Виведення числа у стопчик
 
-num = int(input("Введіть чотирьохзначне число :"))
+num = int(input("Введіть чотирьохзначне число : "))
 print (num // 1000)
 print ((num // 100)%10)
 print ((num // 10)%10)
@@ -62,7 +62,7 @@ print (num % 10)
 
 # 7. Виведення числа у стопчик
 
-num = int(input("Введіть чотирьохзначне число :"))
+num = int(input("Введіть чотирьохзначне число : "))
 a, remainder = divmod (num , 1000)
 b, remainder = divmod (remainder ,  100)
 c,d, = divmod (remainder, 10)
