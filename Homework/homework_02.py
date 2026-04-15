@@ -25,8 +25,8 @@ print ("хвилин = ", minutes)
 # 3. Перетворення секунд у години, хвилини, секунди
 
 qnt = int(input('Введіть кількість секунд :'))
-a, leftover = divmod( qnt , 3600)
-b,c = divmod (leftover, 60)
+a, remainder = divmod( qnt , 3600)
+b,c = divmod (remainder, 60)
 
 print (a)
 print (b)
